@@ -34,6 +34,8 @@ import subprocess
 import sys
 import tempfile
 
+import utils.transport
+import utils.session
 ACTIONS = ("release", "refund")
 U64_MAX = 2**64 - 1
 
