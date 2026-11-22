@@ -9,6 +9,8 @@ import re
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 root = Path(__file__).resolve().parents[1]
 
 
